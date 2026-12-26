@@ -7,11 +7,8 @@
 }
 
 body {
-    margin: 0;
-    padding: 0;
     font-family: Arial, sans-serif;
     background-color: #f8fafc;
-    color: var(--text-color);
     overflow-x: hidden;
 }
 
@@ -182,7 +179,6 @@ section {
     width: 100%;
     max-width: 1000px;
     margin: 0 auto;
-
     display: flex;
     align-items: stretch;
     justify-content: center;
@@ -599,188 +595,316 @@ section img:hover {
    17. RESPONSIVE DESIGN
 ========================================== */
 
-/* Mobile */
-@media (max-width: 575.98px) {
+/* 1. EXTRA SMALL MOBILE: up to 575px */
+@media (max-width: 575px) {
+section { 
+    padding: 35px 0; 
+}
+.section-title { 
+    font-size: 24px; 
+    margin-bottom: 24px; 
+}
+.navbar-brand { 
+    font-size: 19px; 
+}
+.navbar-nav { 
+    padding: 10px 0; 
+}
+.hero, .hero-section { 
+    min-height: auto; 
+    padding: 45px 15px; 
+}
+.hero h1, .hero-section h1 { 
+    font-size: 27px; 
+}
+.hero p, .hero-section p { 
+    font-size: 14px; 
+    line-height: 1.6; 
+}
+.hero .btn, .hero-section .btn { 
+    max-width: 100%; 
+}
+.product-card img, .products-section .card-img-top, .product-section .card-img-top { 
+    height: 175px; 
+    padding: 12px; 
+}
+.product-card .card-body { 
+    padding: 16px; 
+}
+.about-section .row { 
+    row-gap: 20px; 
+}
+.about-section img { 
+    max-height: 260px; 
+    object-fit: contain; 
+}
+.about-card { 
+    padding: 16px; 
+}
+.cart-item { 
+    flex-direction: column; 
+    text-align: center; 
+    padding: 15px; 
+    gap: 12px; 
+}
+.cart-item img { 
+    width: 150px; 
+    height: 140px; 
+}
+.order-summary { 
+    padding: 18px; 
+}
+.auth-section, .login-section { 
+    padding: 35px 12px; 
+    min-height: auto; 
+}
+.auth-container { 
+    flex-direction: column; 
+    gap: 18px; 
+}
+.login-box, .signup-box { 
+    width: 100%; 
+    padding: 20px; 
+}
+.login-box h2, .signup-box h2 { 
+    font-size: 23px; 
+}
+.contact-section { 
+    padding: 35px 12px; 
+    min-height: auto; 
+}
+.contact-section > .container { 
+    max-width: 100%; 
+}
+.contact-section h2 { 
+    font-size: 24px; 
+}
+.contact-form, .contact-info { 
+    padding: 18px; 
+}
+.contact-form .btn { 
+    width: 100%; 
+}
+footer, .footer { 
+    text-align: center; 
+    padding-top: 22px; 
+    padding-bottom: 22px; 
+    font-size: 14px; 
+}
+footer .row > *, .footer .row > * { 
+    margin-bottom: 16px; 
+}
+main img:hover, section img:hover { 
+    transform: scale(1.02); 
+}
+}
 
+/* 2. SMALL / LARGE MOBILE: 576px to 767px */
+@media (min-width: 576px) and (max-width: 767px) {
+section { 
+    padding: 45px 0; 
+}
+.section-title { 
+    font-size: 28px; 
+    margin-bottom: 28px; 
+}
+.navbar-nav { 
+    padding: 10px 0; 
+}
+.hero, .hero-section { 
+    min-height: 330px; 
+    padding: 45px 20px; 
+}
+.hero h1, .hero-section h1 { 
+    font-size: 32px; 
+}
+.product-card img, .products-section .card-img-top, .product-section .card-img-top { 
+    height: 195px; 
+    padding: 14px; 
+}
+.about-section img { 
+    max-height: 320px; 
+    object-fit: contain; 
+}
+.cart-item { 
+    padding: 18px; 
+    gap: 15px; }
+.cart-item img { 
+    width: 150px; 
+}
+.order-summary { 
+    padding: 20px; 
+}
+.auth-section, .login-section { 
+    padding: 45px 15px; 
+    min-height: auto; 
+}
+.auth-container { 
+    flex-direction: column; 
+    gap: 20px; 
+}
+.login-box, .signup-box { 
+    width: 100%; 
+    padding: 24px; 
+}
+.login-box h2, .signup-box h2 { 
+    font-size: 25px; 
+}
+.contact-section { 
+    padding: 45px 15px; 
+}
+.contact-section h2 { 
+    font-size: 27px; 
+}
+.contact-form, .contact-info { 
+    padding: 20px; 
+}
+footer, .footer { 
+    text-align: center; 
+    font-size: 14px; 
+}
+footer .row > *, .footer .row > * { 
+    margin-bottom: 15px; 
+}
+}
+
+/* 3. TABLET: 768px to 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+section { 
+    padding: 55px 0; 
+}
+.section-title { 
+    font-size: 30px; 
+}
+.hero, .hero-section { 
+    min-height: 390px; 
+}
+.hero h1, .hero-section h1 { 
+    font-size: 39px; 
+}
+.product-card img, .products-section .card-img-top, .product-section .card-img-top { 
+    height: 220px; 
+}
+.cart-item { 
+    padding: 20px; 
+    gap: 16px; 
+}
+.cart-item img { 
+    width: 190px; 
+}
+.auth-section, .login-section { 
+    padding: 50px 20px; 
+    min-height: auto; 
+}
+.auth-container { 
+    flex-direction: column; 
+    max-width: 650px; 
+    gap: 20px; 
+}
+.login-box, .signup-box { 
+    width: 100%; 
+    padding: 27px; 
+}
+.contact-section > .container { 
+    max-width: 720px; 
+}
+.contact-form, .contact-info { 
+    padding: 22px; 
+}
+footer, .footer { 
+    font-size: 15px; 
+}
+}
+
+/* 4. LAPTOP: 992px to 1199px */
+@media (min-width: 992px) and (max-width: 1199px) {
+section { 
+    padding: 65px 0; 
+}
+.hero, .hero-section { 
+    min-height: 450px; 
+}
+.hero h1, .hero-section h1 { 
+    font-size: 44px; 
+}
+.product-card img, .products-section .card-img-top, .product-section .card-img-top { 
+    height: 240px; 
+}
+.cart-item img { 
+    width: 220px; 
+}
+.auth-container { 
+    flex-direction: row; 
+    gap: 20px; 
+}
+.auth-section, .login-section { 
+    padding: 55px 20px; 
+}
+.login-box, .signup-box { 
+    padding: 25px; 
+}
+.contact-section > .container { 
+    max-width: 900px; 
+}
+}
+
+/* 5. DESKTOP: 1200px to 1399px */
+@media (min-width: 1200px) and (max-width: 1399px) {
 section {
-    padding: 40px 0;
+     padding: 70px 0; 
 }
-
-.section-title {
-    font-size: 25px;
+.hero, .hero-section { 
+    min-height: 480px; 
 }
-
-.hero,
-.hero-section {
-    min-height: auto;
-    padding: 55px 15px;
+.hero h1, .hero-section h1 { 
+    font-size: 48px; 
 }
-
-.hero h1,
-.hero-section h1 {
-    font-size: 28px;
+.product-card img, .products-section .card-img-top, .product-section .card-img-top { 
+    height: 240px; 
 }
-
-.product-card img {
-    height: 200px;
+.cart-item img { 
+    width: 260px; 
 }
-
-.cart-item {
-    flex-direction: column;
-    text-align: center;
+.auth-container { 
+    flex-direction: row; 
+    gap: 30px; 
 }
-
-.cart-item img {
-    width: 110px;
-    height: 110px;
+.login-box, .signup-box { 
+    padding: 35px; 
 }
-
-.auth-container {
-    flex-direction: column;
-    gap: 20px;
-}
-
-.auth-section,
-.login-section {
-    padding: 35px 12px;
-    min-height: auto;
-}
-
-.auth-container {
-    flex-direction: column;
-    gap: 20px;
-}
-
-.login-box,
-.signup-box {
-    padding: 20px;
-}
-
-.login-box h2,
-.signup-box h2 {
-    font-size: 23px;
+.contact-section > .container { 
+    max-width: 900px; 
 }
 }
 
-.contact-section {
-    padding: 40px 12px;
-    min-height: auto;
-}
-
-.contact-section > .container {
-    max-width: 100%;
-}
-
-.contact-section h2 {
-    font-size: 25px;
-}
-
-.contact-form,
-.contact-info {
-    padding: 20px;
-}
-
-.contact-form .btn {
-    width: 100%;
-}
-
-footer,
-.footer {
-    text-align: center;
-}
-
-main img:hover,
-section img:hover {
-    transform: scale(1.025);
-}
-
-
-/* Tablet */
-@media (min-width: 576px) and (max-width: 991.98px) {
-
-.product-card img {
-    height: 220px;
-}
-
-.auth-container {
-    gap: 20px;
-}
-
-.auth-section,
-.login-section {
-    padding: 45px 15px;
-    min-height: auto;
-}
-
-.auth-container {
-    flex-direction: column;
-    gap: 20px;
-}
-
-.login-box,
-.signup-box {
-    padding: 25px;
-}
-
-.login-box h2,
-.signup-box h2 {
-    font-size: 25px;
-}
-}
-
-
-.contact-section > .container {
-    max-width: 720px;
-}
-
-.contact-form,
-.contact-info {
-    padding: 22px;
-}
-
-
-/* Desktop */
-@media (min-width: 992px) {
-
-.auth-container {
-    flex-direction: row;
-}
-
-.product-card img {
-    height: 240px;
-}
-
-.auth-section,
-.login-section {
-    padding: 55px 20px;
-}
-
-.auth-container {
-    flex-direction: row;
-    gap: 20px;
-}
-
-.login-box,
-.signup-box {
-    padding: 25px;
-}
-
-
-.contact-section > .container {
-    max-width: 900px;
-}
-}
-
-/* Large desktop */
+/* 6. LARGE DESKTOP: 1400px and above */
 @media (min-width: 1400px) {
-
-.product-card img {
-    height: 260px;
+section {
+    padding: 85px 0; 
 }
-
-.hero h1,
-.hero-section h1 {
-    font-size: 56px;
+.section-title { 
+    font-size: 38px; 
+}
+.hero, .hero-section { 
+    min-height: 540px; 
+}
+.hero h1, .hero-section h1 { 
+    font-size: 56px; 
+}
+.product-card img, .products-section .card-img-top, .product-section .card-img-top { 
+    height: 260px; 
+}
+.cart-item img { 
+    width: 300px; 
+}
+.auth-container { 
+    flex-direction: row; 
+    gap: 35px; 
+}
+.login-box, .signup-box { 
+    padding: 40px; 
+}
+.contact-section > .container { 
+    max-width: 950px; 
 }
 }
-
