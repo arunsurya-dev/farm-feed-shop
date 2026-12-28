@@ -163,7 +163,7 @@ section {
 
 /* Page background */
 
-.auth-section,
+.login-section,
 .login-section {
     background: linear-gradient( 135deg, #dbeafe, #e0e7ff, #f3e8ff );
     min-height: 85vh;
@@ -175,7 +175,7 @@ section {
 
 /* Main container alignment */
 
-.auth-container {
+.login-container {
     width: 100%;
     max-width: 1000px;
     margin: 0 auto;
@@ -654,11 +654,11 @@ section {
 .order-summary { 
     padding: 18px; 
 }
-.auth-section, .login-section { 
+.login-section, .login-section { 
     padding: 35px 12px; 
     min-height: auto; 
 }
-.auth-container { 
+.login-container { 
     flex-direction: column; 
     gap: 18px; 
 }
@@ -735,11 +735,11 @@ section {
 .order-summary { 
     padding: 20px; 
 }
-.auth-section, .login-section { 
+.login-section, .login-section { 
     padding: 45px 15px; 
     min-height: auto; 
 }
-.auth-container { 
+.login-container { 
     flex-direction: column; 
     gap: 20px; 
 }
@@ -792,11 +792,11 @@ section {
 .cart-item img { 
     width: 190px; 
 }
-.auth-section, .login-section { 
+.login-section, .login-section { 
     padding: 50px 20px; 
     min-height: auto; 
 }
-.auth-container { 
+.login-container { 
     flex-direction: column; 
     max-width: 650px; 
     gap: 20px; 
@@ -833,11 +833,11 @@ section {
 .cart-item img { 
     width: 220px; 
 }
-.auth-container { 
+.login-container { 
     flex-direction: row; 
     gap: 20px; 
 }
-.auth-section, .login-section { 
+.login-section, .login-section { 
     padding: 55px 20px; 
 }
 .login-box, .signup-box { 
@@ -865,7 +865,7 @@ section {
 .cart-item img { 
     width: 260px; 
 }
-.auth-container { 
+.login-container { 
     flex-direction: row; 
     gap: 30px; 
 }
@@ -897,7 +897,7 @@ section {
 .cart-item img { 
     width: 300px; 
 }
-.auth-container { 
+.login-container { 
     flex-direction: row; 
     gap: 35px; 
 }
