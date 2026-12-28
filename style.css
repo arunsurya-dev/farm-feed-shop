@@ -290,26 +290,6 @@ section {
 }
 
 /* =====================================
-   CONTACT PAGE BACKGROUND
-===================================== */
-
-.contact-section {
-    background: linear-gradient( 135deg, #dbeafe, #e0f2fe, #f0f9ff);
-    padding: 60px 15px;
-    min-height: 75vh;
-}
-
-/* =====================================
-   CONTACT CONTAINER SIZE
-===================================== */
-
-.contact-section > .container {
-    max-width: 900px;
-    width: 100%;
-    margin: 0 auto;
-}
-
-/* =====================================
    CONTACT PAGE HEADING
 ===================================== */
 
@@ -654,9 +634,6 @@ section {
     padding: 35px 12px; 
     min-height: auto; 
 }
-.contact-section > .container { 
-    max-width: 100%; 
-}
 .contact-section h2 { 
     font-size: 24px; 
 }
@@ -783,9 +760,6 @@ section {
     width: 100%; 
     padding: 27px; 
 }
-.contact-section > .container { 
-    max-width: 720px; 
-}
 .contact-form, .contact-info { 
     padding: 22px; 
 }
@@ -822,9 +796,6 @@ section {
 .login-box, .signup-box { 
     padding: 25px; 
 }
-.contact-section > .container { 
-    max-width: 900px; 
-}
 }
 
 /* 5. DESKTOP: 1200px to 1399px */
@@ -850,10 +821,7 @@ section {
     gap: 30px; 
 }
 .login-box, .signup-box { 
-    padding: 35px; 
-}
-.contact-section > .container { 
-    max-width: 900px; 
+    padding: 35px;  
 }
 }
 
@@ -882,9 +850,6 @@ section {
     gap: 35px; 
 }
 .login-box, .signup-box { 
-    padding: 40px; 
-}
-.contact-section > .container { 
-    max-width: 950px; 
+    padding: 40px;  
 }
 }
